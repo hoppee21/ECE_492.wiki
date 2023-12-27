@@ -6,3 +6,6 @@ https://github.com/naztronaut/EP-MQTT
 
 https://www.youtube.com/watch?v=za-IIZ1xVbA
 
+## Mosquitto download
+
+https://mosquitto.org/download/
