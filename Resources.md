@@ -1,3 +1,7 @@
 ## Install MQTT broker on raspberry pi
 https://randomnerdtutorials.com/how-to-install-mosquitto-broker-on-raspberry-pi/
 
+## MOTT server with python
+https://github.com/naztronaut/EP-MQTT
+https://www.youtube.com/watch?v=za-IIZ1xVbA
+
