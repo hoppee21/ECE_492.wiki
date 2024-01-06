@@ -16,7 +16,7 @@ https://mosquitto.org/download/
 https://randomnerdtutorials.com/how-to-install-mosquitto-broker-on-raspberry-pi/
 
 
-##C MQTT libraries resources
+## C MQTT libraries resources
 
 Library used:
 
