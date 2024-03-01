@@ -1,4 +1,4 @@
-## # WIFI Protocol Connection Instruction:
+# WIFI Protocol Connection Instruction:
 
 Name: ece492_test
 
