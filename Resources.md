@@ -32,3 +32,6 @@ Install the built package:
 sudo make install
 ```
 https://eclipse.dev/paho/index.php?page=clients/c/index.php
+
+## Raspberry pi4 case modified from this file
+https://learn.adafruit.com/pi-5-case/cad-files
