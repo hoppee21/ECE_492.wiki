@@ -1,0 +1,1 @@
+https://qr.io/?gad_source=1&gclid=Cj0KCQjw2PSvBhDjARIsAKc2cgMpQ2ddvnzuQO_X4Vwnl_o6h8qB5yA8-VW-pTXnWBNK7tw9Y8zi8r0aAgyAEALw_wcB
